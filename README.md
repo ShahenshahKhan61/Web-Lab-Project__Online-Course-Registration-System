@@ -1,1 +1,1 @@
-# Web-Lab-Project-Online-Course-Registration-System-
+A web-based Online Course Registration System developed using HTML, CSS, JavaScript, PHP, and MySQL. The platform allows students to browse available courses, register for courses, and manage their enrollment through a user-friendly interface.
